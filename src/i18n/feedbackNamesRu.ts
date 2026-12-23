@@ -1,0 +1,22 @@
+/** Russian names for nerves and foramina. Connected from feedbackNames.ts. */
+export const FEEDBACK_NAMES_RU: Record<string, string> = {
+  'infraorbital-foramen': 'Подглазничное отверстие',
+  'ophthalmic-nerve': 'Глазной нерв (V1)',
+  'facial-nerve': 'Лицевой нерв (VII)',
+  'glossopharyngeal-nerve': 'Языкоглоточный нерв (IX)',
+  'vagus-nerve': 'Блуждающий нерв (X)',
+  'hypoglossal-nerve': 'Подъязычный нерв (XII)',
+  'facial-temporal-branch': 'Лицевой нерв, височные ветви',
+  'facial-zygomatic-branch': 'Лицевой нерв, скуловые ветви',
+  'facial-buccal-branch': 'Лицевой нерв, щёчные ветви',
+  'facial-marginal-mandibular-branch': 'Лицевой нерв, краевая ветвь нижней челюсти',
+  'facial-cervical-branch': 'Лицевой нерв, шейная ветвь',
+  'mandibular-canal': 'Канал нижней челюсти',
+  'superior-orbital-fissure': 'Верхняя глазничная щель',
+  'foramen-rotundum': 'Круглое отверстие',
+  'foramen-ovale': 'Овальное отверстие',
+  'stylomastoid-foramen': 'Шилососцевидное отверстие',
+  'jugular-foramen': 'Яремное отверстие',
+  'hypoglossal-canal': 'Канал подъязычного нерва',
+  'articular-eminence': 'Суставной бугорок',
+};
