@@ -20,6 +20,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - run: node tools/russify.mjs
+      
       - run: npm run build
         env:
           DS_BASE: ./
